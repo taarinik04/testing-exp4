@@ -97,3 +97,6 @@ All test cases passed successfully:
 Successfully implemented front-end testing using Jest and React Testing Library. The application components were tested for functionality, user interaction, and UI consistency.
 
 ---
+
+👤 Author
+Taarini Kumar
